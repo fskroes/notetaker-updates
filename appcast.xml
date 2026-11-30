@@ -6,6 +6,53 @@
     <description>Updates for Notetaker</description>
     <language>en</language>
     <item>
+      <title>Notetaker 0.1.0 beta 9</title>
+      <pubDate>Mon, 30 Nov 2026 22:06:23 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Ninth beta. Notes are ready seconds after a call ends, and search finds a word while you type it.
+Notetaker now has its own app icon.
+Beta 8 finds this update within a day and asks to restart.
+
+## What changed
+
+- **Notes during the call (D47).** Notetaker writes the notes while the session records. When the
+  session ends, the notes are on the session page in about 10 s, not after 1.5 minutes. When the
+  better transcript is ready, its notes replace the first ones.
+- **The session ends when the call ends (D47).** When a call app (Teams, Zoom, a browser call)
+  stops its call, the session ends 5 s later, with no click. A browser that only played a video
+  does not end a session.
+- **Search while you type (D48).** Each word you type matches the start of a word: "onboa" finds
+  "onboarding", "vergader" finds "vergadering". The words found are marked in each result.
+- **Open a result at the match (D48).** A session opened from a search shows the transcript at
+  the first match, with a find bar: "1 of 2", Command G for the next match, Shift Command G for
+  the one before, Esc to close.
+- **Command F** from any page opens the session list with the search field ready. The search
+  stays when you open a session and go back.
+- **Speakers in the list.** Each session in the list shows its speakers, not "No speakers named".
+- **A faster list.** With 1,000 sessions, search answers in less than 10 ms and the list shows
+  in 11 ms, not 0.9 s.
+- **An app icon (D49).** A sound wave over note lines, in light, dark, clear and tinted forms.
+
+## What to try
+
+- End a Teams or Zoom call while Notetaker records. Check that the session ends by itself and
+  that the notes show within a few seconds.
+- Type the first letters of a word from a meeting in the search field. Open the result and step
+  through the matches with Command G.
+
+## Known gaps
+
+- Apple's note model often leaves out the decisions of a meeting (#77).
+- A session found only by a word form, such as "shipped" for "ship", opens with no marks (#80).
+- The search field has no magnifier and no clear button (#81).
+- Results after the first 20 show the summary, not the words found (#82).
+- The call end is not tested on a real Teams call yet.</description>
+      <sparkle:fullReleaseNotesLink>https://github.com/fskroes/notetaker-updates/releases/tag/v0.1.0-beta.9</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/fskroes/notetaker-updates/releases/download/v0.1.0-beta.9/Notetaker-0.1.0-beta.9.zip" length="20610848" type="application/octet-stream" sparkle:edSignature="vYSbky9BBwnkroXYPsaGdHjoy1QVbXLtwzSXpn5p0pojBbxvMRVc1vJ2TMhu8O4+0qb6GA6buUiB2RgdA9asBw==" />
+    </item>
+    <item>
       <title>Notetaker 0.1.0 beta 8</title>
       <pubDate>Tue, 24 Nov 2026 10:09:07 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
