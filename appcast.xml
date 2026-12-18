@@ -6,6 +6,35 @@
     <description>Updates for Notetaker</description>
     <language>en</language>
     <item>
+      <title>Notetaker 0.1.0 beta 10</title>
+      <pubDate>Fri, 18 Dec 2026 19:16:03 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">Tenth beta. Fixes microphone capture failures on multichannel and mid-switch audio devices, and finishes the search polish from beta 9.
+Beta 9 finds this update within a day and asks to restart.
+
+## What changed
+
+- **Multichannel and mid-switch microphone capture.** Notetaker now builds the mic tap format with an explicit channel layout for devices with more than two channels, resets and retries transient 0-rate or 0-channel states at Start, and handles sample-rate changes during start and restart.
+- **Input format change recovery.** The mic lane now watches nominal sample rate, input stream configuration, and virtual format changes on the active input device so calls in Safari or on Bluetooth headsets recover when the device switches modes.
+- **Resilient session start.** If the microphone lane still fails to open at Start while system audio succeeds, Notetaker keeps recording the system lane and records the mic failure on the session instead of stopping the meeting. Start failures now show a readable error and write format diagnostics to the journal and log.
+- **Search polish.** Search now marks stemmed matches when opening a session, adds a magnifier and clear button to the search field, and loads snippets for results past the first 20.
+- **Idle write-ahead.** Live notes now write ahead when a session approaches the idle timeout, as they do when a call ends.
+
+## What to try
+
+- Start a recording during a Google Meet call in Safari or with a Bluetooth headset or multichannel microphone. Check that both lanes record and survive mode switches.
+- Search for a stemmed word such as "shipped" and open the matching session. Check that the matches are marked in the transcript.
+
+## Known gaps
+
+- Apple's note model often leaves out the decisions of a meeting (#77).
+- The call end is not tested on a real Teams call yet.</description>
+      <sparkle:fullReleaseNotesLink>https://github.com/fskroes/notetaker-updates/releases/tag/v0.1.0-beta.10</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/fskroes/notetaker-updates/releases/download/v0.1.0-beta.10/Notetaker-0.1.0-beta.10.zip" length="21610954" type="application/octet-stream" sparkle:edSignature="nYzF7qLKoptcbXS8Bim1MkLZbB71U/GxbePc3o0Zb478DAT9xxPCAQvGB8p9tUk2gXEB5vQoEfPQzxXrSrbuDg==" />
+    </item>
+    <item>
       <title>Notetaker 0.1.0 beta 9</title>
       <pubDate>Mon, 30 Nov 2026 22:06:23 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
